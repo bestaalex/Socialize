@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <title>Socialize | Comunidad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="#inicio" class="logo">SOCIALIZE<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      ☰
+    </button>
+
+    <nav id="navigation">
+      <a href="#inicio">Inicio</a>
+      <a href="#registro">Registro</a>
+      <a href="#cuenta">Mi cuenta</a>
+      <a href="#top">Top</a>
+      <a href="#staff">Staff</a>
+      <a href="#reglamento">Reglamento</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#soporte">Soporte</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">BIENVENIDO A SOCIALIZE</span>
+        <h1>Un espacio para <span>conectar.</span></h1>
+        <p>
+          Conoce personas, participa en actividades,
+          consigue puntos y forma parte de nuestra comunidad.
+        </p>
+        <a href="#registro" class="button">Crear una cuenta</a>
+      </div>
+    </section>
+
+    <!-- REGISTRO -->
+    <section id="registro" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">ÚNETE A NOSOTROS</span>
+        <h2>Crear una cuenta</h2>
+        <p>Completa los siguientes campos para conocer el proceso de registro.</p>
+      </div>
+
+      <form id="registerForm" class="register-form">
+        <label for="name">Nombre o alias</label>
+        <input type="text" id="name" placeholder="Escribe tu nombre" required>
+
+        <label for="age">Edad</label>
+        <input type="number" id="age" min="13" max="99" placeholder="Tu edad" required>
+
+        <label for="birthdate">Fecha de nacimiento</label>
+        <input type="date" id="birthdate" required>
+
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" placeholder="Crea una contraseña" required>
+
+        <label for="photo">Fotografía de perfil</label>
+        <input type="file" id="photo" accept="image/png,image/jpeg,image/webp">
+
+        <button type="submit" class="button">Continuar</button>
+
+        <small>
+          Formulario de demostración. No se enviará ni almacenará
+          información personal.
+        </small>
+      </form>
+    </section>
+
+    <!-- MI CUENTA -->
+    <section id="cuenta" class="section dark-section">
+      <div class="section-heading">
+        <span class="eyebrow">ÁREA PERSONAL</span>
+        <h2>Mi cuenta</h2>
+        <p>Consulta tu información y tu progreso dentro de Socialize.</p>
+      </div>
+
+      <div class="stats-grid">
+        <article class="stat-card">
+          <span>Puntos</span>
+          <strong>---</strong>
+          <small>Puntos acumulados</small>
+        </article>
+
+        <article class="stat-card">
+          <span>Posición</span>
+          <strong>---</strong>
+          <small>Tu lugar en el Top</small>
+        </article>
+
+        <article class="stat-card">
+          <span>Progreso</span>
+          <strong>---</strong>
+          <small>Actividad de tu cuenta</small>
+        </article>
+      </div>
+
+      <p class="notice">
+        El panel personal estará disponible cuando se implemente
+        el sistema de cuentas.
+      </p>
+    </section>
+
+    
+<!-- TOP -->
+<section id="top" class="section">
+  <div class="section-heading">
+    <span class="eyebrow">CLASIFICACIÓN</span>
+    <h2>Top de miembros</h2>
+    <p>Conoce a los miembros destacados de nuestra comunidad.</p>
+  </div>
+
+  <div id="topContainer" class="ranking-list">
+    <p>Cargando clasificación de Socialize...</p>
+  </div>
+</section>
+
+<!-- HISTORIAL -->
+<section id="historial" class="section">
+  <div class="section-heading">
+    <span class="eyebrow">MOVIMIENTOS</span>
+    <h2>Historial de puntos</h2>
+    <p>Consulta los movimientos de puntos de Socialize.</p>
+  </div>
+
+  <div id="historialContainer" class="ranking-list">
+    <p>Cargando historial...</p>
+  </div>
+</section>
+    
+      <div id="ranking" class="ranking-list">
+        <div class="ranking-item">
+          <span>01</span>
+          <strong>Próximamente</strong>
+          <small>---</small>
+        </div>
+
+        <div class="ranking-item">
+          <span>02</span>
+          <strong>Próximamente</strong>
+          <small>---</small>
+        </div>
+
+        <div class="ranking-item">
+          <span>03</span>
+          <strong>Próximamente</strong>
+          <small>---</small>
+        </div>
+      </div>
+    </section>
+
+<!-- STAFF -->
+<section id="staff" class="section dark-section celestial-staff">
+
+  <div class="section-heading">
+    <span class="eyebrow">✧ CONSTELACIÓN SOCIALIZE ✧</span>
+    <h2>Nuestro Staff</h2>
+    <p>Las personas que hacen posible nuestra comunidad.</p>
+  </div>
+
+  <div class="staff-grid">
+
+    <article class="staff-card celestial-card">
+      <span class="staff-number">✦ 01</span>
+      <h3>♔ Owners</h3>
+      <p>Dirección y liderazgo de Socialize.</p>
+
+      <div class="staff-members">
+        <span class="celestial-name">✧ Leyla</span>
+        <span class="celestial-name">✧ Jack</span>
+        <span class="celestial-name">✧ Noah</span>
+      </div>
+    </article>
+
+    <article class="staff-card celestial-card">
+      <span class="staff-number">✦ 02</span>
+      <h3>✧ Admins</h3>
+      <p>Administración y organización.</p>
+
+      <div class="staff-members">
+        <span class="celestial-name">✧ Alex</span>
+      </div>
+    </article>
+
+    <article class="staff-card celestial-card">
+      <span class="staff-number">✦ 03</span>
+      <h3>☾ Equipo Service</h3>
+      <p>Atención y asistencia a los miembros.</p>
+
+      <div class="staff-members">
+        <span class="celestial-name">✧ Alex</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- REGLAMENTO -->
+<section id="reglamento" class="section celestial-rules">
+
+  <div class="section-heading">
+    <span class="eyebrow">✧ NORMATIVA SOCIALIZE ✧</span>
+    <h2>Reglamento</h2>
+    <p>Normas de convivencia, seguridad y participación dentro de nuestra comunidad.</p>
+  </div>
+
+  <!-- SECCIÓN I -->
+  <div class="rule-section">
+    <h3>✧ I. Integración y participación</h3>
+
+    <div class="rule-card">
+      <span class="article-tag mild">Art. 1</span>
+      <p>Enviar tu ficha de presentación al ingresar.</p>
+    </div>
+
+    <div class="rule-card">
+      <span class="article-tag medium">Art. 2</span>
+      <p>Comunicar inconvenientes con los administradores, justificar inactividades cuando se solicite y recibir a los nuevos integrantes cuando se esté activo. No etiquetar al grupo en estados.</p>
+    </div>
+  </div>
+
+  <!-- SECCIÓN II -->
+  <div class="rule-section">
+    <h3>✧ II. Seguridad y uso del grupo</h3>
+
+    <div class="rule-card">
+      <span class="article-tag medium">Art. 3</span>
+      <p>No enviar enlaces, promocionar otros grupos ni saturar el chat con spam.</p>
+    </div>
+
+    <div class="rule-card">
+      <span class="article-tag medium">Art. 4</span>
+      <p>No están permitidas las llamadas en el grupo ni los mensajes directos al bot. Los archivos multimedia deberán enviarse mediante “Ver una vez”.</p>
+    </div>
+
+    <div class="rule-card">
+      <span class="article-tag severe">Art. 5</span>
+      <p>Prohibido compartir contenido gore, explícito o sugestivo, mentir sobre la edad, practicar catfishing o suplantar identidades.</p>
+    </div>
+  </div>
+
+  <!-- SECCIÓN III -->
+  <div class="rule-section">
+    <h3>✧ III. Respeto y convivencia</h3>
+
+    <div class="rule-card">
+      <span class="article-tag severe">Art. 6</span>
+      <p>Mantener una convivencia respetuosa e inclusiva. Evitar insultos, discriminación, ofensas, ignorar a los integrantes y faltas de respeto hacia sus gustos, creencias o religiones.</p>
+    </div>
+  </div>
+
+  <!-- SIMBOLOGÍA -->
+  <div class="rule-legend">
+    <h3>✧ Simbología normativa</h3>
+    <span class="article-tag mild">Art. · Leve</span>
+    <span class="article-tag medium">Art. · Medio</span>
+    <span class="article-tag severe">Art. · Grave</span>
+  </div>
+
+</section>
+
+
+<!-- EVENTOS -->
+<section id="eventos" class="section dark-section celestial-events">
+  <div class="section-heading">
+    <span class="eyebrow">✧ PARTICIPA ✧</span>
+    <h2>Eventos y actividades</h2>
+    <p>Momentos especiales, dinámicas y experiencias para compartir en Socialize.</p>
+  </div>
+
+  <div id="eventList" class="event-grid">
+    <article class="event-card celestial-event-card">
+      <span class="event-status">✦ PRÓXIMAMENTE</span>
+      <div class="event-icon">✧</div>
+      <h3>Nuevos eventos</h3>
+      <p>Estamos preparando nuevas actividades para nuestra comunidad. ¡Muy pronto podrás participar!</p>
+      <span class="event-decoration">SOCIALIZE · EVENTOS</span>
+    </article>
+  </div>
+</section>
+
+<!-- SOPORTE -->
+<section id="soporte" class="section celestial-support">
+  <div class="section-heading">
+    <span class="eyebrow">✧ ESTAMOS PARA AYUDARTE ✧</span>
+    <h2>Centro de soporte</h2>
+    <p>¿Tienes alguna duda o inconveniente? Nuestro equipo está aquí para orientarte.</p>
+  </div>
+
+  <div class="support-grid">
+
+    <article class="support-card">
+      <span class="support-icon">✉</span>
+      <h3>Consultas</h3>
+      <p>Resuelve tus dudas sobre el funcionamiento de Socialize.</p>
+      <span class="support-label">ATENCIÓN GENERAL</span>
+    </article>
+
+    <article class="support-card">
+      <span class="support-icon">⚑</span>
+      <h3>Reportes</h3>
+      <p>Comunica situaciones que incumplan nuestro reglamento.</p>
+      <span class="support-label">CONVIVENCIA</span>
+    </article>
+
+    <article class="support-card">
+      <span class="support-icon">✧</span>
+      <h3>Sugerencias</h3>
+      <p>Comparte tus ideas para mejorar nuestra comunidad.</p>
+      <span class="support-label">TU OPINIÓN CUENTA</span>
+    </article>
+
+  </div>
+
+  <div class="support-footer">
+    <p>✦ Socialize · Siempre creciendo juntos ✦</p>
+    <a href="#inicio" class="button">Volver al inicio</a>
+  </div>
+</section>
+
+
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo">SOCIALIZE<span>.</span></a>
+    <p>Una comunidad para conectar y compartir.</p>
+    <small>© 2026 Socialize. Todos los derechos reservados.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
