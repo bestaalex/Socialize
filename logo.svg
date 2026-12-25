@@ -68,3 +68,33 @@
         letter-spacing="2">ADMINS</text>
 </svg>
 
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="28" fill="#080d19"/>
+
+  <circle cx="100" cy="83" r="57"
+          fill="none" stroke="#287bff" stroke-width="5"/>
+
+  <path d="M62 91 V77
+           C62 28 138 28 138 77 V91"
+        fill="none" stroke="#ffffff"
+        stroke-width="8" stroke-linecap="round"/>
+
+  <rect x="49" y="78" width="20" height="37"
+        rx="9" fill="#287bff"/>
+
+  <rect x="131" y="78" width="20" height="37"
+        rx="9" fill="#287bff"/>
+
+  <path d="M138 112 C138 132 119 139 101 139"
+        fill="none" stroke="#ffffff"
+        stroke-width="6" stroke-linecap="round"/>
+
+  <circle cx="96" cy="139" r="7" fill="#287bff"/>
+
+  <text x="100" y="177" text-anchor="middle"
+        fill="#ffffff" font-family="Arial"
+        font-size="19" font-weight="bold"
+        letter-spacing="2">SERVICE</text>
+</svg>
+
