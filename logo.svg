@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150">
+  <rect width="500" height="150" rx="18" fill="#080d19"/>
+
+  <circle cx="78" cy="75" r="48" fill="none"
+          stroke="#287bff" stroke-width="5"/>
+
+  <path d="M100 48 C82 32 48 43 48 65
+           C48 88 99 78 99 99
+           C99 120 62 124 43 103"
+        fill="none" stroke="#ffffff"
+        stroke-width="12" stroke-linecap="round"/>
+
+  <path d="M108 37 L122 23"
+        stroke="#287bff" stroke-width="5"
+        stroke-linecap="round"/>
+
+  <text x="150" y="83" fill="#ffffff"
+        font-family="Arial, sans-serif"
+        font-size="43" font-weight="700"
+        letter-spacing="2">SOCIALIZE</text>
+
+  <text x="153" y="112" fill="#5798ff"
+        font-family="Arial, sans-serif"
+        font-size="15" letter-spacing="7">
+    COMMUNITY
+  </text>
+</svg>
